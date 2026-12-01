@@ -43,8 +43,8 @@ Screenshots of the main visualizations:
 ```text
 Titanic-EDA/
 │
-├── Titanic_EDA.ipynb
-├── train.csv
+├── titanic_eda.py
+├── titanic.csv
 └── README.md
 ```
 
@@ -61,7 +61,6 @@ jupyter notebook
 
 **Kayaba Jean Cephas SANDWIDI**
 
-- GitHub: [Cephas24](https://github.com/Cephas24)
 - LinkedIn: [heiscephas](https://www.linkedin.com/in/heiscephas/)
 
 ---
